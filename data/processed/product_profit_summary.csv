@@ -1,0 +1,16 @@
+Product Name,Division,origin_factory,order_rows,units,sales,gross_profit,cost,avg_lead_time_days,gross_margin_pct
+Everlasting Gobstopper,Sugar,Secret Factory,3,13.0,130.0,104.0,26.0,1394.6666666666667,80.0
+Fizzy Lifting Drinks,Sugar,Sugar Shack,6,21.0,78.75,47.25,31.5,1273.5,60.0
+Fun Dip,Sugar,Sugar Shack,3,8.0,12.0,4.8,7.2,1272.6666666666667,40.0
+Hair Toffee,Sugar,The Other Factory,4,17.0,76.5,59.5,17.0,1455.25,77.77777777777777
+Kazookles,Other,The Other Factory,96,371.0,1205.75,92.75,1113.0,1272.9895833333333,7.6923076923076925
+Laffy Taffy,Sugar,Sugar Shack,10,27.0,53.73,33.480000000000004,20.25,1383.1,62.31155778894473
+Lickable Wallpaper,Other,Secret Factory,94,393.0,7860.0,3930.0,3930.0,1339.1382978723404,50.0
+Nerds,Sugar,Sugar Shack,4,10.0,15.0,7.0,8.0,1274.0,46.666666666666664
+SweeTARTS,Sugar,Sugar Shack,10,41.0,61.5,28.7,32.8,1383.5,46.666666666666664
+Wonka Bar - Fudge Mallows,Chocolate,Lot's O' Nuts,1818,6914.0,24890.4,16593.6,8296.8,1314.2420242024202,66.66666666666666
+Wonka Bar - Milk Chocolate,Chocolate,Wicked Choccy's,2137,8267.0,26867.75,17443.37,9424.38,1316.7646233036967,64.92307692307692
+Wonka Bar - Nutty Crunch Surprise,Chocolate,Lot's O' Nuts,1810,6755.0,23574.95,16819.95,6755.0,1328.9154696132596,71.34670487106017
+Wonka Bar - Triple Dazzle Caramel,Chocolate,Wicked Choccy's,2015,7596.0,28485.0,18610.2,9874.8,1325.6610421836228,65.33333333333333
+Wonka Bar -Scrumdiddlyumptious,Chocolate,Lot's O' Nuts,2064,7743.0,27874.8,19357.5,8517.3,1320.6419573643411,69.44444444444444
+Wonka Gum,Other,Secret Factory,120,478.0,597.5,310.7,286.8,1306.525,52.0

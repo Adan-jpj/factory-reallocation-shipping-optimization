@@ -1,0 +1,17 @@
+{
+  "selected_candidate_by_validation_mae": "Gradient Boosting",
+  "selection_validation": "train_before_2025_test_2025",
+  "selection_metrics": {
+    "MAE_days": 336.88254712667094,
+    "RMSE_days": 383.12509262063304,
+    "R2": -3.453921876728738
+  },
+  "warning": "Candidate selection is not evidence of reliable future prediction. Inspect temporal metrics and extrapolation warning.",
+  "features": [
+    "Product Name",
+    "origin_factory",
+    "Region",
+    "Ship Mode"
+  ],
+  "target": "lead_time_days"
+}

@@ -1,0 +1,155 @@
+Product Name,Region,Ship Mode,origin_factory,order_rows,avg_lead_time_days,median_lead_time_days,lead_time_std_days,gross_profit_sum,sales_sum,route_cluster
+Everlasting Gobstopper,Gulf,Standard Class,Secret Factory,1,1273.0,1273.0,0.0,32.0,40.0,2
+Everlasting Gobstopper,Interior,Standard Class,Secret Factory,1,1641.0,1641.0,0.0,24.0,30.0,2
+Everlasting Gobstopper,Pacific,First Class,Secret Factory,1,1270.0,1270.0,0.0,48.0,60.0,2
+Fizzy Lifting Drinks,Atlantic,First Class,Sugar Shack,1,1637.0,1637.0,0.0,9.0,15.0,2
+Fizzy Lifting Drinks,Atlantic,Standard Class,Sugar Shack,1,1274.0,1274.0,0.0,11.25,18.75,2
+Fizzy Lifting Drinks,Gulf,Standard Class,Sugar Shack,1,909.0,909.0,0.0,9.0,15.0,2
+Fizzy Lifting Drinks,Interior,First Class,Sugar Shack,1,907.0,907.0,0.0,4.5,7.5,2
+Fizzy Lifting Drinks,Interior,Standard Class,Sugar Shack,1,1640.0,1640.0,0.0,6.75,11.25,2
+Fizzy Lifting Drinks,Pacific,Standard Class,Sugar Shack,1,1274.0,1274.0,0.0,6.75,11.25,2
+Fun Dip,Atlantic,Standard Class,Sugar Shack,1,1275.0,1275.0,0.0,2.4,6.0,2
+Fun Dip,Gulf,Second Class,Sugar Shack,1,1272.0,1272.0,0.0,0.6,1.5,2
+Fun Dip,Interior,Second Class,Sugar Shack,1,1271.0,1271.0,0.0,1.8,4.5,2
+Hair Toffee,Atlantic,Standard Class,The Other Factory,1,1639.0,1639.0,0.0,17.5,22.5,2
+Hair Toffee,Gulf,Same Day,The Other Factory,1,1635.0,1635.0,0.0,7.0,9.0,2
+Hair Toffee,Pacific,First Class,The Other Factory,1,1272.0,1272.0,0.0,17.5,22.5,2
+Hair Toffee,Pacific,Standard Class,The Other Factory,1,1275.0,1275.0,0.0,17.5,22.5,2
+Kazookles,Atlantic,First Class,The Other Factory,5,1271.6,1271.0,258.09455631609126,6.0,78.0,0
+Kazookles,Atlantic,Same Day,The Other Factory,2,1269.0,1269.0,0.0,1.5,19.5,2
+Kazookles,Atlantic,Second Class,The Other Factory,8,1180.5,1271.0,259.2064814004464,8.5,110.5,0
+Kazookles,Atlantic,Standard Class,The Other Factory,22,1307.5,1274.0,274.411881944607,21.25,276.25,0
+Kazookles,Gulf,First Class,The Other Factory,4,1180.75,1089.5,350.15746457843795,3.25,42.25,0
+Kazookles,Gulf,Same Day,The Other Factory,2,1086.5,1086.5,258.0939751330898,2.25,29.25,0
+Kazookles,Gulf,Second Class,The Other Factory,3,1150.3333333333333,1271.0,210.73522091319558,2.0,26.0,0
+Kazookles,Gulf,Standard Class,The Other Factory,9,1355.3333333333333,1275.0,243.62727679798093,12.0,156.0,0
+Kazookles,Interior,First Class,The Other Factory,2,1272.0,1272.0,517.6021638285528,1.75,22.75,0
+Kazookles,Interior,Second Class,The Other Factory,2,1272.0,1272.0,517.6021638285528,1.5,19.5,0
+Kazookles,Interior,Standard Class,The Other Factory,7,1169.2857142857142,1273.0,178.1522890541632,6.5,84.5,0
+Kazookles,Pacific,First Class,The Other Factory,5,1418.0,1272.0,200.8332641770282,3.75,48.75,0
+Kazookles,Pacific,Same Day,The Other Factory,2,1452.0,1452.0,258.8010819142764,1.75,22.75,0
+Kazookles,Pacific,Second Class,The Other Factory,8,1409.0,1454.5,272.4581226013064,7.5,97.5,0
+Kazookles,Pacific,Standard Class,The Other Factory,15,1201.2,1273.0,247.06193555462974,13.25,172.25,0
+Laffy Taffy,Atlantic,First Class,Sugar Shack,1,1271.0,1271.0,0.0,1.24,1.99,2
+Laffy Taffy,Atlantic,Same Day,Sugar Shack,1,1635.0,1635.0,0.0,4.96,7.96,2
+Laffy Taffy,Atlantic,Standard Class,Sugar Shack,4,1457.75,1458.0,212.17818769452563,11.16,17.91,0
+Laffy Taffy,Gulf,Standard Class,Sugar Shack,2,1092.0,1092.0,258.8010819142764,13.64,21.89,0
+Laffy Taffy,Interior,First Class,Sugar Shack,1,1272.0,1272.0,0.0,1.24,1.99,2
+Laffy Taffy,Pacific,Standard Class,Sugar Shack,1,1638.0,1638.0,0.0,1.24,1.99,2
+Lickable Wallpaper,Atlantic,First Class,Secret Factory,9,1515.111111111111,1637.0,258.8606982744022,350.0,700.0,0
+Lickable Wallpaper,Atlantic,Same Day,Secret Factory,2,1269.0,1269.0,0.0,70.0,140.0,2
+Lickable Wallpaper,Atlantic,Second Class,Secret Factory,5,1345.8,1273.0,305.7428658202837,210.0,420.0,0
+Lickable Wallpaper,Atlantic,Standard Class,Secret Factory,19,1351.1052631578948,1275.0,287.8654961256196,760.0,1520.0,0
+Lickable Wallpaper,Gulf,First Class,Secret Factory,1,906.0,906.0,0.0,40.0,80.0,2
+Lickable Wallpaper,Gulf,Second Class,Secret Factory,3,1394.3333333333333,1638.0,422.90936775310774,90.0,180.0,0
+Lickable Wallpaper,Gulf,Standard Class,Secret Factory,6,1334.3333333333333,1273.5,275.160801471915,240.0,480.0,0
+Lickable Wallpaper,Interior,First Class,Secret Factory,1,1637.0,1637.0,0.0,90.0,180.0,2
+Lickable Wallpaper,Interior,Same Day,Secret Factory,1,1635.0,1635.0,0.0,40.0,80.0,2
+Lickable Wallpaper,Interior,Second Class,Secret Factory,5,1344.8,1272.0,306.03872304007547,280.0,560.0,0
+Lickable Wallpaper,Interior,Standard Class,Secret Factory,8,1228.25,1091.5,362.42979615762437,300.0,600.0,0
+Lickable Wallpaper,Pacific,First Class,Secret Factory,8,1226.0,1271.0,234.05860072090616,310.0,620.0,0
+Lickable Wallpaper,Pacific,Same Day,Secret Factory,1,904.0,904.0,0.0,20.0,40.0,2
+Lickable Wallpaper,Pacific,Second Class,Secret Factory,6,1515.5,1637.0,189.39033766272243,300.0,600.0,0
+Lickable Wallpaper,Pacific,Standard Class,Secret Factory,19,1293.842105263158,1275.0,285.105489864501,830.0,1660.0,0
+Nerds,Atlantic,Standard Class,Sugar Shack,4,1274.0,1274.0,422.0434416818566,7.0,15.0,0
+SweeTARTS,Atlantic,Second Class,Sugar Shack,1,1640.0,1640.0,0.0,3.5,7.5,2
+SweeTARTS,Atlantic,Standard Class,Sugar Shack,4,1274.5,1274.0,298.0229297665981,13.3,28.5,0
+SweeTARTS,Interior,Second Class,Sugar Shack,1,1272.0,1272.0,0.0,1.4,3.0,2
+SweeTARTS,Interior,Standard Class,Sugar Shack,3,1395.6666666666667,1273.0,212.46489906178226,7.699999999999999,16.5,0
+SweeTARTS,Pacific,Second Class,Sugar Shack,1,1638.0,1638.0,0.0,2.8,6.0,2
+Wonka Bar - Fudge Mallows,Atlantic,First Class,Lot's O' Nuts,109,1338.5045871559632,1272.0,249.40661519090736,916.8,1375.2,0
+Wonka Bar - Fudge Mallows,Atlantic,Same Day,Lot's O' Nuts,22,1368.8636363636363,1269.0,201.36635540951013,180.0,270.0,0
+Wonka Bar - Fudge Mallows,Atlantic,Second Class,Lot's O' Nuts,93,1339.3010752688172,1273.0,263.6857807639466,861.6,1292.4,0
+Wonka Bar - Fudge Mallows,Atlantic,Standard Class,Lot's O' Nuts,324,1306.898148148148,1274.0,263.9729418942163,2860.8,4291.2,1
+Wonka Bar - Fudge Mallows,Gulf,First Class,Lot's O' Nuts,39,1299.5384615384614,1271.0,282.89898198490783,336.0,504.0,0
+Wonka Bar - Fudge Mallows,Gulf,Same Day,Lot's O' Nuts,22,1236.0,1269.0,249.87768436348443,216.0,324.0,0
+Wonka Bar - Fudge Mallows,Gulf,Second Class,Lot's O' Nuts,58,1367.0862068965516,1273.0,270.2159165571091,504.0,756.0,0
+Wonka Bar - Fudge Mallows,Gulf,Standard Class,Lot's O' Nuts,172,1293.4186046511627,1274.0,277.5118337971497,1540.8,2311.2000000000003,0
+Wonka Bar - Fudge Mallows,Interior,First Class,Lot's O' Nuts,54,1346.111111111111,1272.0,259.58433149408836,487.2,730.8000000000001,0
+Wonka Bar - Fudge Mallows,Interior,Same Day,Lot's O' Nuts,24,1391.0833333333333,1269.0,232.9681666379909,189.6,284.4,0
+Wonka Bar - Fudge Mallows,Interior,Second Class,Lot's O' Nuts,74,1302.0405405405406,1273.0,261.9102868043759,700.8,1051.2,0
+Wonka Bar - Fudge Mallows,Interior,Standard Class,Lot's O' Nuts,258,1299.6782945736434,1274.0,262.6062304852782,2450.4,3675.6,1
+Wonka Bar - Fudge Mallows,Pacific,First Class,Lot's O' Nuts,74,1345.472972972973,1271.0,256.7566527114502,645.6,968.4,0
+Wonka Bar - Fudge Mallows,Pacific,Same Day,Lot's O' Nuts,30,1281.5,1269.0,244.41058586476703,271.2,406.8,0
+Wonka Bar - Fudge Mallows,Pacific,Second Class,Lot's O' Nuts,121,1329.8181818181818,1272.0,275.2680511792095,1152.0,1728.0,0
+Wonka Bar - Fudge Mallows,Pacific,Standard Class,Lot's O' Nuts,344,1305.218023255814,1274.0,266.61642252262527,3280.8,4921.2,1
+Wonka Bar - Milk Chocolate,Atlantic,First Class,Wicked Choccy's,84,1297.4880952380952,1271.0,225.4564042514981,550.71,848.25,0
+Wonka Bar - Milk Chocolate,Atlantic,Same Day,Wicked Choccy's,37,1298.837837837838,1269.0,234.04730214133983,322.83,497.25,0
+Wonka Bar - Milk Chocolate,Atlantic,Second Class,Wicked Choccy's,105,1335.2095238095237,1273.0,223.5959480521685,784.92,1209.0,0
+Wonka Bar - Milk Chocolate,Atlantic,Standard Class,Wicked Choccy's,413,1306.084745762712,1274.0,262.7218804935066,3270.5,5037.5,1
+Wonka Bar - Milk Chocolate,Gulf,First Class,Wicked Choccy's,58,1309.2931034482758,1272.0,253.24345187292693,396.68,611.0,0
+Wonka Bar - Milk Chocolate,Gulf,Same Day,Wicked Choccy's,15,1171.8,1269.0,257.1192608221218,139.26,214.5,0
+Wonka Bar - Milk Chocolate,Gulf,Second Class,Wicked Choccy's,69,1299.0,1273.0,275.51155628586406,675.2,1040.0,0
+Wonka Bar - Milk Chocolate,Gulf,Standard Class,Wicked Choccy's,191,1289.7068062827225,1274.0,264.6741152232691,1650.02,2541.5,1
+Wonka Bar - Milk Chocolate,Interior,First Class,Wicked Choccy's,72,1357.7916666666667,1272.0,284.2897221616718,550.71,848.25,0
+Wonka Bar - Milk Chocolate,Interior,Same Day,Wicked Choccy's,25,1342.4,1269.0,279.2098971502741,164.57999999999998,253.5,0
+Wonka Bar - Milk Chocolate,Interior,Second Class,Wicked Choccy's,96,1326.2083333333333,1273.5,259.6401930067092,799.6899999999999,1231.75,0
+Wonka Bar - Milk Chocolate,Interior,Standard Class,Wicked Choccy's,306,1326.862745098039,1274.0,266.12945349464337,2428.61,3740.75,1
+Wonka Bar - Milk Chocolate,Pacific,First Class,Wicked Choccy's,99,1352.7373737373737,1272.0,269.0262329162606,791.25,1218.75,0
+Wonka Bar - Milk Chocolate,Pacific,Same Day,Wicked Choccy's,31,1304.8064516129032,1269.0,272.9218959525282,229.99,354.25,0
+Wonka Bar - Milk Chocolate,Pacific,Second Class,Wicked Choccy's,133,1344.045112781955,1274.0,271.68282712655883,1158.3899999999999,1784.25,0
+Wonka Bar - Milk Chocolate,Pacific,Standard Class,Wicked Choccy's,403,1315.1464019851117,1274.0,272.9160221204627,3530.0299999999997,5437.25,1
+Wonka Bar - Nutty Crunch Surprise,Atlantic,First Class,Lot's O' Nuts,79,1354.5443037974683,1272.0,233.68221888339193,859.05,1204.05,0
+Wonka Bar - Nutty Crunch Surprise,Atlantic,Same Day,Lot's O' Nuts,33,1369.0,1269.0,278.31468250884643,271.41,380.41,0
+Wonka Bar - Nutty Crunch Surprise,Atlantic,Second Class,Lot's O' Nuts,91,1328.9120879120878,1273.0,249.28549667451304,883.95,1238.95,0
+Wonka Bar - Nutty Crunch Surprise,Atlantic,Standard Class,Lot's O' Nuts,287,1371.0522648083625,1275.0,244.4930406150418,2609.52,3657.52,1
+Wonka Bar - Nutty Crunch Surprise,Gulf,First Class,Lot's O' Nuts,40,1326.175,1272.0,268.595386055413,331.17,464.17,0
+Wonka Bar - Nutty Crunch Surprise,Gulf,Same Day,Lot's O' Nuts,15,1439.8666666666666,1635.0,234.0545927362939,169.32,237.32,0
+Wonka Bar - Nutty Crunch Surprise,Gulf,Second Class,Lot's O' Nuts,65,1328.676923076923,1273.0,283.2944089024432,592.62,830.62,0
+Wonka Bar - Nutty Crunch Surprise,Gulf,Standard Class,Lot's O' Nuts,176,1309.5738636363637,1274.0,255.2823315443145,1616.01,2265.01,1
+Wonka Bar - Nutty Crunch Surprise,Interior,First Class,Lot's O' Nuts,55,1351.3272727272727,1272.0,269.6330877696615,515.4300000000001,722.4300000000001,0
+Wonka Bar - Nutty Crunch Surprise,Interior,Same Day,Lot's O' Nuts,25,1430.2,1270.0,213.21585306913764,189.24,265.24,0
+Wonka Bar - Nutty Crunch Surprise,Interior,Second Class,Lot's O' Nuts,106,1317.377358490566,1273.0,245.45454250198955,1015.92,1423.92,0
+Wonka Bar - Nutty Crunch Surprise,Interior,Standard Class,Lot's O' Nuts,266,1320.9436090225563,1274.0,267.30223268897464,2497.47,3500.4700000000003,1
+Wonka Bar - Nutty Crunch Surprise,Pacific,First Class,Lot's O' Nuts,112,1304.0089285714287,1272.0,284.06767039035594,931.26,1305.26,0
+Wonka Bar - Nutty Crunch Surprise,Pacific,Same Day,Lot's O' Nuts,30,1354.6666666666667,1269.0,266.09828795122826,251.49,352.49,0
+Wonka Bar - Nutty Crunch Surprise,Pacific,Second Class,Lot's O' Nuts,93,1311.5483870967741,1272.0,260.75411189925694,789.33,1106.33,0
+Wonka Bar - Nutty Crunch Surprise,Pacific,Standard Class,Lot's O' Nuts,337,1298.160237388724,1274.0,269.3077288511995,3296.76,4620.76,1
+Wonka Bar - Triple Dazzle Caramel,Atlantic,First Class,Wicked Choccy's,88,1354.6363636363637,1272.0,258.56759190205383,791.35,1211.25,0
+Wonka Bar - Triple Dazzle Caramel,Atlantic,Same Day,Wicked Choccy's,27,1215.0740740740741,1269.0,242.03526855619873,262.15,401.25,0
+Wonka Bar - Triple Dazzle Caramel,Atlantic,Second Class,Wicked Choccy's,122,1323.3524590163934,1273.0,279.46125626682823,1185.8,1815.0,0
+Wonka Bar - Triple Dazzle Caramel,Atlantic,Standard Class,Wicked Choccy's,321,1324.2772585669782,1274.0,255.17859140700062,2871.4,4395.0,1
+Wonka Bar - Triple Dazzle Caramel,Gulf,First Class,Wicked Choccy's,41,1324.8048780487804,1272.0,277.66240468527553,372.40000000000003,570.0,0
+Wonka Bar - Triple Dazzle Caramel,Gulf,Same Day,Wicked Choccy's,15,1293.5333333333333,1269.0,217.00719759842957,107.8,165.0,0
+Wonka Bar - Triple Dazzle Caramel,Gulf,Second Class,Wicked Choccy's,61,1302.3934426229507,1272.0,285.64869325149067,592.9,907.5,0
+Wonka Bar - Triple Dazzle Caramel,Gulf,Standard Class,Wicked Choccy's,213,1339.413145539906,1275.0,242.3571320366317,1923.25,2943.75,1
+Wonka Bar - Triple Dazzle Caramel,Interior,First Class,Wicked Choccy's,52,1363.0384615384614,1272.5,297.1602170044566,492.45,753.75,0
+Wonka Bar - Triple Dazzle Caramel,Interior,Same Day,Wicked Choccy's,28,1399.892857142857,1269.0,248.0579889320557,218.05,333.75,0
+Wonka Bar - Triple Dazzle Caramel,Interior,Second Class,Wicked Choccy's,81,1331.20987654321,1273.0,248.02916744051413,796.25,1218.75,0
+Wonka Bar - Triple Dazzle Caramel,Interior,Standard Class,Wicked Choccy's,290,1295.7379310344827,1274.0,263.3358275507325,2638.65,4038.75,1
+Wonka Bar - Triple Dazzle Caramel,Pacific,First Class,Wicked Choccy's,96,1347.53125,1272.0,270.0274041892004,906.5,1387.5,0
+Wonka Bar - Triple Dazzle Caramel,Pacific,Same Day,Wicked Choccy's,45,1407.4888888888888,1634.0,261.9627508411888,453.25,693.75,0
+Wonka Bar - Triple Dazzle Caramel,Pacific,Second Class,Wicked Choccy's,123,1346.6747967479675,1273.0,260.3989214532497,1127.0,1725.0,0
+Wonka Bar - Triple Dazzle Caramel,Pacific,Standard Class,Wicked Choccy's,412,1315.9733009708739,1274.0,257.2952080839162,3871.0,5925.0,1
+Wonka Bar -Scrumdiddlyumptious,Atlantic,First Class,Lot's O' Nuts,112,1327.044642857143,1272.0,269.6948689044431,1037.5,1494.0,0
+Wonka Bar -Scrumdiddlyumptious,Atlantic,Same Day,Lot's O' Nuts,34,1237.0294117647059,1269.0,275.37142798619954,300.0,432.0,0
+Wonka Bar -Scrumdiddlyumptious,Atlantic,Second Class,Lot's O' Nuts,120,1327.2333333333333,1273.0,253.76846236874505,1087.5,1566.0,0
+Wonka Bar -Scrumdiddlyumptious,Atlantic,Standard Class,Lot's O' Nuts,357,1297.7310924369747,1274.0,255.20895924488926,3447.5,4964.4,1
+Wonka Bar -Scrumdiddlyumptious,Gulf,First Class,Lot's O' Nuts,47,1372.3829787234042,1272.0,282.0194684300059,442.5,637.2,0
+Wonka Bar -Scrumdiddlyumptious,Gulf,Same Day,Lot's O' Nuts,12,1299.6666666666667,1269.0,188.4348613439057,102.5,147.6,0
+Wonka Bar -Scrumdiddlyumptious,Gulf,Second Class,Lot's O' Nuts,60,1321.2166666666667,1272.5,264.7980421138809,575.0,828.0,0
+Wonka Bar -Scrumdiddlyumptious,Gulf,Standard Class,Lot's O' Nuts,191,1299.151832460733,1274.0,259.9542327821597,1887.5,2718.0,1
+Wonka Bar -Scrumdiddlyumptious,Interior,First Class,Lot's O' Nuts,56,1363.0535714285713,1272.0,272.04674863258055,587.5,846.0,0
+Wonka Bar -Scrumdiddlyumptious,Interior,Same Day,Lot's O' Nuts,15,1415.4,1269.0,185.5958743383823,142.5,205.20000000000002,0
+Wonka Bar -Scrumdiddlyumptious,Interior,Second Class,Lot's O' Nuts,95,1287.8315789473684,1273.0,255.06877056112862,837.5,1206.0,0
+Wonka Bar -Scrumdiddlyumptious,Interior,Standard Class,Lot's O' Nuts,293,1332.8395904436861,1274.0,252.64325558307027,2740.0,3945.6,1
+Wonka Bar -Scrumdiddlyumptious,Pacific,First Class,Lot's O' Nuts,113,1361.8053097345132,1272.0,260.86657982876034,1110.0,1598.4,0
+Wonka Bar -Scrumdiddlyumptious,Pacific,Same Day,Lot's O' Nuts,43,1354.2558139534883,1269.0,250.24274814888707,350.0,504.0,0
+Wonka Bar -Scrumdiddlyumptious,Pacific,Second Class,Lot's O' Nuts,144,1287.861111111111,1273.0,262.25367026599963,1220.0,1756.8,0
+Wonka Bar -Scrumdiddlyumptious,Pacific,Standard Class,Lot's O' Nuts,372,1336.1639784946237,1275.0,265.8646626776086,3490.0,5025.6,1
+Wonka Gum,Atlantic,First Class,Secret Factory,8,1226.0,1271.0,305.22216732827815,24.7,47.5,0
+Wonka Gum,Atlantic,Same Day,Secret Factory,1,1269.0,1269.0,0.0,4.55,8.75,2
+Wonka Gum,Atlantic,Second Class,Secret Factory,3,1516.0,1637.0,210.44476710053877,5.85,11.25,0
+Wonka Gum,Atlantic,Standard Class,Secret Factory,25,1317.88,1275.0,285.4896845772189,74.75,143.75,0
+Wonka Gum,Gulf,First Class,Secret Factory,4,1180.75,1089.5,350.15746457843795,14.95,28.75,0
+Wonka Gum,Gulf,Same Day,Secret Factory,1,1635.0,1635.0,0.0,2.6,5.0,2
+Wonka Gum,Gulf,Second Class,Secret Factory,9,1435.6666666666667,1637.0,265.72542219366215,23.400000000000002,45.0,0
+Wonka Gum,Gulf,Standard Class,Secret Factory,12,1304.75,1274.5,328.99519891495515,37.05,71.25,0
+Wonka Gum,Interior,First Class,Secret Factory,9,1271.6666666666667,1272.0,365.62617521178646,24.7,47.5,0
+Wonka Gum,Interior,Same Day,Secret Factory,2,1452.0,1452.0,258.8010819142764,5.85,11.25,0
+Wonka Gum,Interior,Second Class,Secret Factory,4,1090.0,1090.5,210.73680267100957,11.05,21.25,0
+Wonka Gum,Interior,Standard Class,Secret Factory,14,1274.0714285714287,1274.0,287.0168754850259,31.2,60.0,0
+Wonka Gum,Pacific,First Class,Secret Factory,6,1393.3333333333333,1454.0,298.6748510783368,8.45,16.25,0
+Wonka Gum,Pacific,Same Day,Secret Factory,3,1269.6666666666667,1270.0,365.5001139990702,9.1,17.5,0
+Wonka Gum,Pacific,Second Class,Secret Factory,8,1363.625,1274.0,257.9445884570671,16.25,31.25,0
+Wonka Gum,Pacific,Standard Class,Secret Factory,11,1241.0,1274.0,303.53484149270247,16.25,31.25,0

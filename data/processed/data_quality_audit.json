@@ -1,0 +1,81 @@
+{
+  "rows": 10194,
+  "columns": 18,
+  "source_columns": [
+    "Row ID",
+    "Order ID",
+    "Order Date",
+    "Ship Date",
+    "Ship Mode",
+    "Customer ID",
+    "Country/Region",
+    "City",
+    "State/Province",
+    "Postal Code",
+    "Division",
+    "Region",
+    "Product ID",
+    "Product Name",
+    "Sales",
+    "Units",
+    "Gross Profit",
+    "Cost"
+  ],
+  "missing_cells": 0,
+  "duplicate_full_rows": 0,
+  "duplicate_row_ids": 0,
+  "unmapped_products": [],
+  "date_format": "DD-MM-YYYY",
+  "order_date_min": "2024-01-02",
+  "order_date_max": "2025-12-31",
+  "ship_date_min": "2026-06-30",
+  "ship_date_max": "2030-06-28",
+  "lead_time_days": {
+    "count": 10194,
+    "min": 904,
+    "p25": 1271.0,
+    "median": 1274.0,
+    "mean": 1320.8418677653522,
+    "p75": 1638.0,
+    "max": 1642,
+    "negative_or_zero": 0,
+    "over_30_days": 10194,
+    "distinct_values": 28
+  },
+  "sales_total": 141783.63,
+  "gross_profit_total": 93442.79999999999,
+  "cost_total": 48340.83,
+  "gross_profit_sales_ratio": 0.6590521063679917,
+  "gross_profit_equals_sales_minus_cost_mismatches": 0,
+  "records_by_order_year": {
+    "2024": 4181,
+    "2025": 6013
+  },
+  "lead_time_by_order_year": {
+    "2024": {
+      "count": 4181,
+      "mean": 1094.0184166467352,
+      "median": 1269.0,
+      "min": 904,
+      "max": 1277
+    },
+    "2025": {
+      "count": 6013,
+      "mean": 1478.5582903708632,
+      "median": 1637.0,
+      "min": 1269,
+      "max": 1642
+    }
+  },
+  "lead_time_bands": {
+    "904-915 days": 2051,
+    "1269-1277 days": 4764,
+    "1634-1642 days": 3379
+  },
+  "limitations": [
+    "Ship dates are retained exactly as supplied; resulting lead times are unusually long.",
+    "Current factory is inferred from the project-brief product mapping.",
+    "Product and factory are confounded: each product has one mapped current factory in historical data.",
+    "No shipping cost, factory capacity, inventory, customer coordinates or road-distance data are supplied."
+  ]
+}

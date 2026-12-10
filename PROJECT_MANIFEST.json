@@ -1,0 +1,22 @@
+{
+  "project": "Factory Reallocation & Shipping Optimization Recommendation System",
+  "organization_case": "Nassau Candy Distributor",
+  "dataset_file": "data/raw/orders.tsv",
+  "source_dataset_preserved": true,
+  "source_date_format": "DD-MM-YYYY",
+  "files_created": [
+    ".gitignore",
+    "README.md",
+    "SUBMISSION_CHECKLIST.md",
+    "app.py",
+    "requirements.txt",
+    "run_pipeline.py",
+    "src/__init__.py",
+    "src/config.py",
+    "src/data.py",
+    "src/modeling.py",
+    "src/optimization.py",
+    "src/reports.py",
+    "tests/test_project.py"
+  ]
+}
